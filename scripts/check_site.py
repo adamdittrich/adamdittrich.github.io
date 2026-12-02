@@ -19,7 +19,8 @@ EXPECTED_PAGES = {'index.html', 'research.html', 'publications.html', 'data.html
                   'czechoslovakia-financial-stress.html', 'czechoslovak-commercial-banking.html',
                   'czech-lands-historical-gis.html', 'romania-interwar.html', 'italy-interwar.html',
                   'the-missing-j.html', '404.html',
-                  'assets/files/datasets/commercial-banking/index.html'}
+                  'assets/files/datasets/commercial-banking/index.html',
+                  'assets/files/notes/brief-2028.html'}
 # Google's verification file must be published verbatim, not treated as an HTML page.
 VERIFICATION_FILE = 'googlef2fc63fa3b1ebcdd.html'
 VERIFICATION_TEXT = 'google-site-verification: googlef2fc63fa3b1ebcdd.html'
