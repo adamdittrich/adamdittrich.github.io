@@ -10,7 +10,7 @@ from urllib.parse import unquote, urlsplit
 
 
 PROTECTED_PAGE = "czech-lands-historical-gis.html"
-PROTECTED_PAGES = (PROTECTED_PAGE, "romania-interwar.html", "italy-interwar.html")
+PROTECTED_PAGES = (PROTECTED_PAGE, "romania-interwar.html", "italy-interwar.html", "brief-2028.html")
 PLAINTEXT_PREFIXES = (
     "assets/files/datasets/historical-gis/",
     "data_sources/historical-gis/",
